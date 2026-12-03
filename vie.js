@@ -123,6 +123,9 @@ function arreter() {
   clearInterval(minuteur);
 }
 
+const boutonPas = document.getElementById("boutonPas");
+boutonPas.addEventListener("click", tour);
+
 boutonLancer.addEventListener("click", () => {
   if (enMarche) {
     arreter();
@@ -135,4 +138,4 @@ boutonLancer.addEventListener("click", () => {
 remplirAuHasard();
 afficher();
 lancer();
-// Variante de test 1.
+// Variante de test 3.
