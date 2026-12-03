@@ -138,4 +138,4 @@ boutonLancer.addEventListener("click", () => {
 remplirAuHasard();
 afficher();
 lancer();
-// Variante de test 6.
+// Variante de test 7.
