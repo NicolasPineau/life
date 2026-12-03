@@ -124,7 +124,10 @@ function arreter() {
 }
 
 const boutonPas = document.getElementById("bouton-pas");
-boutonPas.addEventListener("click", lancer);
+boutonPas.addEventListener("click", () => {
+  generationSuivante(grille);
+  afficher();
+});
 
 boutonLancer.addEventListener("click", () => {
   if (enMarche) {
@@ -138,4 +141,4 @@ boutonLancer.addEventListener("click", () => {
 remplirAuHasard();
 afficher();
 lancer();
-// Variante de test 4.
+// Variante de test 5.
